@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "endpointId": "tiktok-shop-search",
+  "templateVersion": "2.0.0",
+  "method": "POST",
+  "path": "/v1/tiktok-shop/search",
+  "landingPage": "https://socq.ai/apis/tiktok-shop/search",
+  "docsPage": "https://docs.socq.ai/api-manual/tiktok-shop/search",
+  "generatedFrom": "SocQAPI/socq-example-template"
+}

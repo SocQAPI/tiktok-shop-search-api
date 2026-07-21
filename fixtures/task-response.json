@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "data": {
+    "task_id": "EXAMPLE_TASK_ID",
+    "status": "succeeded",
+    "result_count": 1,
+    "error_message": null,
+    "created_time": "2026-07-17T08:00:00Z",
+    "finished_time": "2026-07-17T08:00:03Z",
+    "results": {
+      "limit": 100,
+      "next_cursor": null,
+      "has_more": false,
+      "items": [
+        {
+          "id": "EXAMPLE_RECORD_ID",
+          "platform": "tiktok-shop",
+          "resource": "search",
+          "type": "product",
+          "url": "https://example.com/tiktok-shop/search/public-record",
+          "metrics": {},
+          "media": [],
+          "created_at": null,
+          "collected_at": "2026-07-17T08:00:02Z",
+          "extra": {}
+        }
+      ]
+    }
+  }
+}
